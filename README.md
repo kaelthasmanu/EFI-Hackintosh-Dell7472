@@ -1,6 +1,6 @@
 # OpenCore EFI for Dell 7472 Hackintosh
 
-This repository contains an OpenCore EFI configured for a Dell 7472 laptop running macOS Tahoe. It is tailored to a Skylake platform with Intel HD Graphics 520 and is not a universal EFI for every Dell laptop.
+This repository contains an OpenCore EFI configured for a Dell Inspiron 14 7472 laptop running macOS Tahoe. The graphics properties in `config.plist` use device ID `5916`, which corresponds to the Intel UHD Graphics 620 used with the 8th-generation mobile platform, not Skylake HD Graphics 520. Some 7472 configurations also include a discrete NVIDIA GPU, which this EFI may disable through its ACPI table. Confirm the exact CPU and graphics hardware before using or tuning this EFI.
 
 The current configuration includes a `config.plist.sequoia-before-tahoe-2026-09-12.backup` file, which preserves the pre-Tahoe setup for reference or rollback.
 
@@ -11,8 +11,8 @@ The current configuration includes a `config.plist.sequoia-before-tahoe-2026-09-
 | Laptop | Dell 7472 |
 | Bootloader | OpenCore |
 | Target OS | macOS Tahoe |
-| Platform | Intel Skylake |
-| Integrated graphics | Intel HD Graphics 520 |
+| Platform | 8th-generation Intel mobile platform (Kaby Lake Refresh) |
+| Integrated graphics | Intel UHD Graphics 620 (configured device ID `5916`) |
 | SMBIOS | MacBookPro15,2 |
 | Audio | AppleALC, layout ID 13 |
 | Wi-Fi | Intel Wireless 7265 via itlwm |
@@ -35,6 +35,8 @@ The EFI enables the following hardware and laptop features through OpenCore, ACP
 - I2C/HID touchpad support and PS/2 keyboard, mouse, and trackpad support
 - USB power properties and EC, SBUS, GPI0, MCHC, and CPU power-management SSDTs
 - OpenCanopy graphical boot picker and Reset NVRAM entry
+
+This EFI does not include a custom USB port map. Port availability, USB sleep behavior, and related power management therefore have not been verified for every 7472 hardware revision; map the ports on the target laptop before treating USB or sleep behavior as optimized.
 
 ## EFI Layout
 
