@@ -24,7 +24,7 @@ The current configuration includes a `config.plist.sequoia-before-tahoe-2026-09-
 
 The EFI enables the following hardware and laptop features through OpenCore, ACPI tables, and kernel extensions:
 
-- Intel HD 520 graphics acceleration and framebuffer configuration
+- Intel UHD Graphics 620 acceleration and framebuffer configuration
 - HDMI startup detection through the WhateverGreen `igfxonln=1` boot argument
 - Internal display backlight control and brightness hotkeys
 - Audio through AppleALC
