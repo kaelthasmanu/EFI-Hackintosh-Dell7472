@@ -1104,7 +1104,7 @@
 				AAAAAAAAAAAAAAAAAAA=
 				</data>
 				<key>boot-args</key>
-				<string>-no_compat_check -ibtcompatbeta igfxonln=1</string>
+				<string>-no_compat_check -ibtcompatbeta igfxonln=1 darkwake=0</string>
 				<key>csr-active-config</key>
 				<data>
 				AwoAAA==

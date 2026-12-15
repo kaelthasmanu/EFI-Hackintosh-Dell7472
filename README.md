@@ -29,6 +29,7 @@ The EFI enables the following hardware and laptop features through OpenCore, ACP
 - Internal display backlight control and brightness hotkeys
 - Audio through AppleALC
 - Intel Wi-Fi and Bluetooth
+- `darkwake=0` is enabled to avoid Bluetooth and other device wake failures after sleep
 - Realtek wired Ethernet
 - NVMe storage support
 - Battery reporting, Dell sensors, ambient light sensor, CPU monitoring, and Super I/O monitoring
