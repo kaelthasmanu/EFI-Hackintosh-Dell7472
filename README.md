@@ -20,6 +20,10 @@ The current configuration includes a `config.plist.sequoia-before-tahoe-2026-09-
 | Ethernet | Realtek RTL8111 |
 | Storage | NVMe, with NVMeFix |
 
+### Wi-Fi network selection
+
+This EFI loads `itlwm.kext` for the Intel Wireless 7265. Use the HeliPort app to scan for and switch Wi-Fi networks; HeliPort is an app, not a kext, and must be installed separately from the EFI. HoRNDIS provides Android USB tethering rather than Wi-Fi, and its upstream project does not support macOS Tahoe.
+
 ## Included Support
 
 The EFI enables the following hardware and laptop features through OpenCore, ACPI tables, and kernel extensions:
