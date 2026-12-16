@@ -15,10 +15,12 @@ The current configuration includes a `config.plist.sequoia-before-tahoe-2026-09-
 | Integrated graphics | Intel UHD Graphics 620 (configured device ID `5916`) |
 | SMBIOS | MacBookPro15,2 |
 | Audio | AppleALC, layout ID 13 |
-| Wi-Fi | Intel Wireless 7265 via itlwm |
+| Wi-Fi | Intel Wireless 7265 via AirportItlwm on macOS Tahoe |
 | Bluetooth | Intel Bluetooth 7265 |
 | Ethernet | Realtek RTL8111 |
 | Storage | NVMe, with NVMeFix |
+
+On Tahoe, the EFI uses the experimental [AirportItlwm 2.4.0-alpha Tahoe build](https://github.com/laobamac/itlwm/releases/tag/v2.4.0-alpha) so Wi-Fi is managed through macOS instead of HeliPort. The build is from an archived fork and requires hardware validation; its SHA-256 is `a5d098e6752592435c021aa6e8d08c64ee6aab9f2786660a6c72d7af1218fcf9`. The existing itlwm kext remains enabled only on kernels earlier than Tahoe as a fallback. Only one Wi-Fi kext is loaded for each macOS kernel version.
 
 ## Included Support
 
