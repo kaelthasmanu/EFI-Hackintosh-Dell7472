@@ -9,12 +9,12 @@ The current configuration includes a `config.plist.sequoia-before-tahoe-2026-09-
 | Component | Configuration |
 | --- | --- |
 | Laptop | Dell 7472 |
-| Bootloader | OpenCore |
+| Bootloader | OpenCore 1.0.8 |
 | Target OS | macOS Tahoe |
 | Platform | 8th-generation Intel mobile platform (Kaby Lake Refresh) |
 | Integrated graphics | Intel UHD Graphics 620 (configured device ID `5916`) |
 | SMBIOS | MacBookPro15,2 |
-| Audio | AppleALC, layout ID 13 |
+| Audio | AppleALC 1.9.8, layout ID 13 |
 | Wi-Fi | Intel Wireless 7265 via itlwm |
 | Bluetooth | Intel Bluetooth 7265 |
 | Ethernet | Realtek RTL8111 |
